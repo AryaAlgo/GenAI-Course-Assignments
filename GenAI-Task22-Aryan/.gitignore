@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+faiss_novatech_index/
+chroma_novatech_db/
+pipeline_faiss_store/
+pipeline_chroma_store/
+faiss_pipeline_index/

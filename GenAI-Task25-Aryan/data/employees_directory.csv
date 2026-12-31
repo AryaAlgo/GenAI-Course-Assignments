@@ -1,0 +1,9 @@
+employee_id,name,department,role,location,primary_skills
+EMP-101,Aarav Sharma,AI Engineering,Senior GenAI Engineer,Bengaluru,Python; LangChain; RAG; PyTorch
+EMP-102,Priya Nair,Data Science,Lead Data Scientist,Hyderabad,Pandas; Scikit-learn; NLP; Statistics
+EMP-103,Rohan Verma,Platform Engineering,MLOps Engineer,Bengaluru,Docker; Kubernetes; Render; CI/CD
+EMP-104,Ananya Iyer,Product,AI Product Manager,Mumbai,Roadmapping; UX Research; Analytics
+EMP-105,Kabir Mehta,AI Engineering,NLP Engineer,Pune,spaCy; NLTK; Text Processing; Embeddings
+EMP-106,Sneha Kulkarni,Data Engineering,Data Pipeline Architect,Hyderabad,SQL; ETL; Apache Spark; Data Modeling
+EMP-107,Vikram Desai,Security,AI Governance Lead,Delhi,Data Privacy; Compliance; Access Control
+EMP-108,Meera Joshi,Engineering,Backend Python Developer,Bengaluru,FastAPI; Streamlit; PostgreSQL; REST APIs

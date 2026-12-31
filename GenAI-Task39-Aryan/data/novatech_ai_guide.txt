@@ -1,0 +1,16 @@
+NovaTech GenAI Platform & Deployment Handbook
+
+1. Overview of NovaTech GenAI Assistant
+NovaTech's GenAI Assistant helps engineers and analysts answer questions conversationally and query uploaded PDF or TXT documents using Retrieval-Augmented Generation (RAG). It supports cloud LLM inference via Groq (ultra-low latency) and OpenAI, while storing conversation history in Streamlit session state.
+
+2. Deployment Architecture (Streamlit Cloud & Hugging Face Spaces)
+This application is intentionally designed with lightweight, pure-Python dependencies so it builds in under 60 seconds on both Streamlit Community Cloud and Hugging Face Spaces free CPU tiers. Secrets (GROQ_API_KEY and OPENAI_API_KEY) are read seamlessly from both Streamlit Cloud's st.secrets store and Hugging Face Spaces' environment variables.
+
+3. Employee Leave & Learning Stipend Reference
+Full-time NovaTech employees receive 20 days of paid annual leave, 10 days of sick leave, and 12 public holidays each year. Every engineer receives an annual Rs. 50,000 learning and certification stipend covering courses, books, cloud sandboxes, and AI conferences, with receipts uploaded within 30 days.
+
+4. Hybrid Work & Engineering Standards
+Core collaboration hours run from 10:30 AM to 4:30 PM IST, Monday through Friday. Engineers collaborate in-office on Tuesdays and Thursdays in Bengaluru or Hyderabad, and work remotely on Mondays, Wednesdays, and Fridays. All production apps pin dependencies in requirements.txt and keep API keys out of Git repositories.
+
+5. Incident Escalation & SLA Targets
+Production GenAI services target 99.9 percent uptime and p95 latency under 1.8 seconds. Severity-1 outages must be acknowledged within 15 minutes and escalated to the Platform Engineering Lead after 45 minutes.

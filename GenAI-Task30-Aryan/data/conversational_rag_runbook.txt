@@ -1,0 +1,16 @@
+NovaTech Conversational RAG & Deployment Runbook
+
+1. Architecture of Conversational RAG Systems
+Unlike single-turn RAG where every question is treated independently, a Conversational RAG Assistant combines two stages on every user turn. First, a history-aware query contextualizer rewrites ambiguous follow-up prompts such as "Explain more" or "What about the previous point?" into a self-contained search query using recent chat history. Second, the vector store retriever fetches relevant chunks for that rewritten query and injects both the retrieved context and the trimmed conversation history into the final answer prompt.
+
+2. Grounding and Hallucination Prevention
+All internal NovaTech assistants must strictly ground answers in retrieved company documents. System prompts explicitly instruct the model to rely only on the supplied context and reply with "I don't know" whenever requested facts are absent from the retrieved excerpts. Returning source filenames and page numbers alongside every response lets engineers verify claims immediately.
+
+3. Message History Trimming Policies
+Unbounded conversation histories grow linearly with every turn, eventually exceeding model context windows, increasing latency, raising token costs, and introducing stale topic drift. NovaTech recommends trimming message history before passing it to MessagesPlaceholder using either a sliding message-count window (for example, keeping the most recent 6 messages / 3 turns) or an approximate token budget (for example, 300 to 600 tokens). Always start trimmed windows on a HumanMessage so turn alternation stays valid.
+
+4. Incident Response & On-Call Escalation
+Production AI services are monitored via structured logs and health endpoints (/health). Severity-1 outages impacting live customer chat must be acknowledged within 15 minutes by the primary on-call engineer and escalated to the Platform Engineering lead if unresolved after 45 minutes. Post-incident reviews are documented within 48 hours and added to the knowledge base.
+
+5. Model & Provider Configuration
+NovaTech RAG services remain provider-agnostic through environment variables. Engineers can run OpenAI (gpt-4o-mini), Groq (llama-3.3-70b-versatile), or local Ollama (llama3) behind the exact same LangChain LCEL chain simply by updating LLM_PROVIDER in .env. Local Hugging Face embeddings (sentence-transformers/all-MiniLM-L6-v2) allow offline indexing with zero embedding API cost.

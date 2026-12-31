@@ -1,0 +1,16 @@
+NovaTech Internal Engineering & Knowledge Assistant Notes
+
+1. Onboarding & Engineering Culture
+Welcome to the NovaTech AI Engineering team. Our Personal Knowledge Assistant project consolidates internal documentation, project notes, employee directories, policy handbooks, and public developer guides into a unified retrieval pipeline. Every engineer is expected to follow clean modular coding standards, write reproducible notebooks, and keep datasets versioned alongside preprocessing scripts.
+
+2. Working Hours & Hybrid Policy
+NovaTech follows a flexible hybrid work schedule. Core collaboration hours run from 10:30 AM to 4:30 PM IST, Monday through Friday. Engineers work from the Bengaluru or Hyderabad offices on Tuesdays and Thursdays, while Mondays, Wednesdays, and Fridays are remote-friendly. All team stand-ups are recorded and summarized in our internal knowledge base so distributed teammates stay aligned.
+
+3. Data Ingestion Best Practices
+Before building Retrieval-Augmented Generation (RAG) workflows, raw sources must be ingested cleanly with accurate metadata. Plain text notes are loaded using TextLoader, structured CSV rosters use CSVLoader so each row becomes an addressable document, and multi-page PDF manuals are parsed page-by-page using PyPDFLoader. Preserving source filenames, row indices, and page numbers ensures downstream answers remain traceable and auditable.
+
+4. Text Splitting & Chunking Guidelines
+Large documents exceed LLM context windows and dilute retrieval precision when embedded as a single block. Splitting text into overlapping chunks (for example, 400 to 600 characters with 80 to 100 characters of overlap) preserves local semantic context across chunk boundaries. RecursiveCharacterTextSplitter is preferred for general prose because it splits along paragraphs first, then sentences, before falling back to individual words.
+
+5. Security & Data Hygiene
+Never commit API keys, database credentials, or personal customer records to public repositories. Sensitive internal documents should be scrubbed of personally identifiable information (PII) before indexing. Regular audits verify that outdated policy drafts are archived so the assistant always retrieves current guidelines.

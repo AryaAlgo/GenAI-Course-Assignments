@@ -1,0 +1,44 @@
+[
+  {
+    "product_id": 101,
+    "product_name": "Wireless Mouse",
+    "category": "Accessories",
+    "price": 799,
+    "in_stock": true
+  },
+  {
+    "product_id": 102,
+    "product_name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "price": 2499,
+    "in_stock": true
+  },
+  {
+    "product_id": 103,
+    "product_name": "27-inch 4K Monitor",
+    "category": "Displays",
+    "price": 24999,
+    "in_stock": true
+  },
+  {
+    "product_id": 104,
+    "product_name": "USB-C Docking Hub",
+    "category": "Accessories",
+    "price": 1899,
+    "in_stock": false
+  },
+  {
+    "product_id": 105,
+    "product_name": "Noise-Cancelling Headphones",
+    "category": "Audio",
+    "price": 6999,
+    "in_stock": true
+  },
+  {
+    "product_id": 106,
+    "product_name": "1TB NVMe SSD",
+    "category": "Storage",
+    "price": 5499,
+    "in_stock": true
+  }
+]

@@ -1,0 +1,251 @@
+customer_id,signup_date,gender,age,city,membership_tier,device_type,annual_income,avg_session_minutes,orders_per_year,satisfaction_score,customer_feedback,annual_spend
+CUST-1001,2022-09-06,Male,57,Delhi,Gold,Mobile,59482.13,21.6,11,4.1,Average delivery speed but fair pricing overall,1431.59
+CUST-1002,2025-05-20,Female,21,Pune,Platinum,Mobile,72178.62,31.4,17,4.2,Satisfied with quality and flexible return policy,3364.15
+CUST-1003,2022-04-08,Male,36,Bengaluru,Platinum,Mobile,88693.58,31.5,22,3.1,Customer support resolved my issue quickly,5237.97
+CUST-1004,2025-12-20,Male,39,Bengaluru,Silver,Mobile,75787.64,23.8,15,3.2,Satisfied with quality and flexible return policy,1752.83
+CUST-1005,2022-09-16,Female,54,Mumbai,Silver,Desktop,58222.85,19.7,14,3.6,Satisfied with quality and flexible return policy,1319.72
+CUST-1006,2023-09-06,Male,24,Hyderabad,Gold,Mobile,97752.15,46.5,27,3.7,Packaging was sturdy and arrived ahead of schedule,4747.24
+CUST-1007,2022-12-08,Male,38,Hyderabad,Silver,Mobile,105162.9,30.6,22,3.5,Packaging was sturdy and arrived ahead of schedule,4005.43
+CUST-1008,2025-04-03,Male,25,Mumbai,Gold,Tablet,82385.69,22.1,18,2.9,Good product selection with reliable shipping,2663.61
+CUST-1009,2023-07-29,Female,53,Mumbai,Silver,Mobile,92446.93,35.3,25,4.6,App interface is clean and easy to navigate,3909.01
+CUST-1010,2024-12-23,Female,46,Delhi,Bronze,Mobile,98081.16,27.1,16,3.9,Packaging was sturdy and arrived ahead of schedule,2465.89
+CUST-1011,2022-04-09,Female,40,Mumbai,Bronze,Desktop,95732.09,26.0,18,3.8,Good product selection with reliable shipping,2212.84
+CUST-1012,2023-10-24,Male,36,Hyderabad,Gold,Mobile,84896.08,32.5,24,4.0,Great discounts during seasonal sales events,4374.81
+CUST-1013,2025-08-23,Male,25,Bengaluru,Bronze,Mobile,84565.29,17.7,19,3.1,Good product selection with reliable shipping,2108.16
+CUST-1014,2025-09-15,Male,59,Mumbai,Bronze,Mobile,82912.87,30.8,14,3.7,Average delivery speed but fair pricing overall,1955.77
+CUST-1015,2022-11-01,Female,47,Pune,Silver,Tablet,48955.91,43.3,17,3.5,Good product selection with reliable shipping,2217.02
+CUST-1016,2023-07-30,Female,33,Mumbai,Bronze,Mobile,86715.19,31.7,22,2.5,Fast delivery and smooth checkout experience,2518.86
+CUST-1017,2023-08-21,Male,37,Bengaluru,Silver,Mobile,43527.91,25.0,14,3.5,Satisfied with quality and flexible return policy,1498.75
+CUST-1018,2024-04-05,Female,50,Mumbai,Gold,Mobile,55313.41,23.9,16,3.5,App interface is clean and easy to navigate,2411.88
+CUST-1019,2024-02-24,Male,50,Mumbai,Bronze,Mobile,99374.87,24.7,18,4.1,Customer support resolved my issue quickly,2533.13
+CUST-1020,2022-06-04,Male,39,Mumbai,Gold,Desktop,89644.62,26.0,19,4.3,Customer support resolved my issue quickly,3023.8
+CUST-1021,2025-01-18,Male,32,Mumbai,Gold,Mobile,103235.36,25.0,22,4.3,App interface is clean and easy to navigate,4706.57
+CUST-1022,2022-11-26,Female,48,Mumbai,Silver,Mobile,66294.84,35.3,17,3.3,Average delivery speed but fair pricing overall,2033.91
+CUST-1023,2023-04-05,Male,47,Mumbai,Bronze,Desktop,47802.77,14.1,10,2.8,Satisfied with quality and flexible return policy,1131.27
+CUST-1024,2025-05-12,Male,45,Delhi,Silver,Desktop,66950.82,34.9,18,4.1,App interface is clean and easy to navigate,2825.85
+CUST-1025,2024-10-03,Male,22,Delhi,Bronze,Mobile,74142.66,25.0,14,4.8,Satisfied with quality and flexible return policy,1682.76
+CUST-1026,2023-08-02,Female,39,Bengaluru,Silver,Desktop,73658.76,31.0,19,4.5,Average delivery speed but fair pricing overall,2754.84
+CUST-1027,2025-08-25,Female,46,Bengaluru,Platinum,Desktop,95807.29,19.0,27,4.4,Packaging was sturdy and arrived ahead of schedule,5881.93
+CUST-1028,2023-07-30,Female,60,Delhi,Platinum,Mobile,64413.32,38.6,18,4.3,Packaging was sturdy and arrived ahead of schedule,3643.89
+CUST-1029,2024-04-05,Female,42,Pune,Gold,Desktop,79392.72,38.0,23,3.4,Easy ordering process on mobile app,3985.24
+CUST-1030,2022-12-26,Male,34,Hyderabad,Silver,Desktop,51238.83,35.7,14,4.3,Great discounts during seasonal sales events,1789.91
+CUST-1031,2023-12-19,Male,43,Mumbai,Gold,Mobile,81456.66,15.9,17,2.4,Customer support resolved my issue quickly,3098.75
+CUST-1032,2024-04-02,Male,26,Mumbai,Gold,Tablet,72065.28,34.6,20,3.7,Packaging was sturdy and arrived ahead of schedule,3137.45
+CUST-1033,2025-03-22,Female,22,Mumbai,Silver,Mobile,56253.92,31.2,18,3.6,Love the loyalty perks and early access offers,1966.19
+CUST-1034,2023-07-25,Female,48,Bengaluru,Silver,Desktop,67047.58,15.2,16,3.9,Average delivery speed but fair pricing overall,1653.18
+CUST-1035,2025-07-30,Female,62,Delhi,Bronze,Tablet,68132.31,27.8,16,3.3,Fast delivery and smooth checkout experience,1432.72
+CUST-1036,2024-06-05,Female,56,Bengaluru,Bronze,Mobile,66326.74,30.9,19,2.3,Great discounts during seasonal sales events,1454.26
+CUST-1037,2022-04-13,Female,44,Mumbai,Silver,Desktop,109198.17,32.4,17,4.0,Average delivery speed but fair pricing overall,3500.43
+CUST-1038,2024-12-15,Female,20,Bengaluru,Bronze,Mobile,69932.63,29.4,20,3.2,App interface is clean and easy to navigate,2847.37
+CUST-1039,2024-04-19,Female,62,Delhi,Bronze,Desktop,66878.18,30.3,17,3.6,Easy ordering process on mobile app,2314.9
+CUST-1040,2023-07-23,Male,38,Mumbai,Gold,Desktop,27953.53,39.8,19,3.9,Love the loyalty perks and early access offers,1631.8
+CUST-1041,2023-11-14,Female,31,Hyderabad,Platinum,Mobile,53221.65,37.8,17,4.4,Love the loyalty perks and early access offers,3139.15
+CUST-1042,2023-03-17,Male,58,Mumbai,Silver,Mobile,66475.46,5.1,9,3.0,Fast delivery and smooth checkout experience,1423.76
+CUST-1043,2024-06-15,Male,51,Pune,Gold,Mobile,57597.09,25.5,16,2.6,Packaging was sturdy and arrived ahead of schedule,2089.16
+CUST-1044,2024-04-07,Female,51,Mumbai,Platinum,Mobile,101015.86,26.7,23,3.8,Packaging was sturdy and arrived ahead of schedule,5513.23
+CUST-1045,2023-10-16,Male,31,Hyderabad,Bronze,Mobile,68536.31,14.0,14,3.3,Satisfied with quality and flexible return policy,867.95
+CUST-1046,2023-02-21,Male,62,Pune,Silver,Mobile,99057.33,28.8,23,3.2,Love the loyalty perks and early access offers,4018.17
+CUST-1047,2023-08-06,Female,38,Pune,Silver,Mobile,73295.8,38.0,15,3.0,Customer support resolved my issue quickly,1937.94
+CUST-1048,2023-12-28,Female,42,Hyderabad,Bronze,Mobile,72781.78,19.3,17,3.5,Packaging was sturdy and arrived ahead of schedule,1955.8
+CUST-1049,2023-11-20,Male,52,Hyderabad,Gold,Desktop,70135.27,30.7,19,4.2,Satisfied with quality and flexible return policy,2547.29
+CUST-1050,2023-03-28,Female,48,Delhi,Silver,Desktop,72079.72,20.7,15,3.2,Average delivery speed but fair pricing overall,2234.05
+CUST-1051,2024-04-29,Female,26,Hyderabad,Silver,Desktop,108094.7,22.6,17,2.2,Average delivery speed but fair pricing overall,3317.29
+CUST-1052,2022-11-27,Female,32,Mumbai,Bronze,Mobile,23288.17,39.8,13,4.4,Customer support resolved my issue quickly,752.53
+CUST-1053,2024-01-02,Male,34,Delhi,Bronze,Desktop,29967.54,23.7,4,2.4,Easy ordering process on mobile app,363.84
+CUST-1054,2022-06-27,Male,60,Delhi,Platinum,Desktop,60593.41,31.7,21,4.4,Fast delivery and smooth checkout experience,2931.52
+CUST-1055,2023-11-21,Male,50,Hyderabad,Bronze,Mobile,72305.09,13.0,9,2.4,Great discounts during seasonal sales events,854.49
+CUST-1056,2025-02-18,Male,35,Bengaluru,Bronze,Mobile,86492.19,42.9,21,3.5,Satisfied with quality and flexible return policy,2559.19
+CUST-1057,2025-04-09,Female,51,Bengaluru,Bronze,Desktop,81934.83,32.8,18,3.5,Fast delivery and smooth checkout experience,1681.52
+CUST-1058,2024-10-11,Male,51,Delhi,Silver,Mobile,63930.84,26.5,19,3.4,Great discounts during seasonal sales events,2655.96
+CUST-1059,2024-12-24,Female,36,Bengaluru,Silver,Mobile,93399.92,32.6,20,3.3,Packaging was sturdy and arrived ahead of schedule,3153.74
+CUST-1060,2022-04-07,Female,36,Mumbai,Silver,Tablet,93634.1,16.7,15,3.4,Satisfied with quality and flexible return policy,2061.59
+CUST-1061,2023-05-14,Male,58,Bengaluru,Bronze,Mobile,75865.21,37.5,17,3.7,Good product selection with reliable shipping,1890.33
+CUST-1062,2024-08-13,Female,43,Bengaluru,Bronze,Mobile,92215.81,25.4,21,4.0,App interface is clean and easy to navigate,3178.98
+CUST-1063,2025-03-14,Male,25,Mumbai,Gold,Tablet,77725.55,26.4,20,3.6,App interface is clean and easy to navigate,3525.2
+CUST-1064,2024-04-30,Male,50,Bengaluru,Silver,Desktop,60208.86,24.1,14,3.0,Satisfied with quality and flexible return policy,1621.07
+CUST-1065,2025-05-31,Male,44,Bengaluru,Silver,Mobile,86654.15,23.4,17,2.9,Customer support resolved my issue quickly,2800.61
+CUST-1066,2023-02-03,Male,41,Bengaluru,Gold,Desktop,74322.88,33.6,16,2.8,Packaging was sturdy and arrived ahead of schedule,2407.1
+CUST-1067,2022-08-13,Male,50,Bengaluru,Gold,Desktop,72028.14,30.0,20,3.8,Average delivery speed but fair pricing overall,3294.55
+CUST-1068,2022-05-07,Female,58,Delhi,Bronze,Mobile,102932.03,33.2,16,3.5,Average delivery speed but fair pricing overall,2303.27
+CUST-1069,2024-04-30,Female,33,Bengaluru,Silver,Desktop,22000.0,27.9,13,2.2,Good product selection with reliable shipping,986.27
+CUST-1070,2024-08-29,Female,37,Pune,Silver,Mobile,42228.63,32.1,15,3.4,Easy ordering process on mobile app,1684.42
+CUST-1071,2023-02-21,Female,27,Pune,Silver,Mobile,47071.52,24.6,19,2.9,Good product selection with reliable shipping,1752.05
+CUST-1072,2025-02-18,Female,47,Bengaluru,Gold,Desktop,64371.53,45.8,19,5.0,Fast delivery and smooth checkout experience,3260.38
+CUST-1073,2024-12-15,Male,36,Bengaluru,Silver,Mobile,66653.23,15.5,13,2.1,Fast delivery and smooth checkout experience,1823.32
+CUST-1074,2023-06-10,Female,34,Delhi,Gold,Desktop,40346.16,38.1,22,3.1,App interface is clean and easy to navigate,1678.11
+CUST-1075,2022-12-15,Female,49,Hyderabad,Gold,Desktop,51311.68,38.9,22,4.6,Love the loyalty perks and early access offers,3640.56
+CUST-1076,2024-12-19,Female,36,Delhi,Silver,Mobile,53922.32,21.2,12,4.0,App interface is clean and easy to navigate,778.51
+CUST-1077,2024-09-07,Female,39,Hyderabad,Platinum,Desktop,123605.91,45.8,32,4.4,Satisfied with quality and flexible return policy,9128.12
+CUST-1078,2022-09-07,Male,38,Delhi,Silver,Mobile,109836.58,36.0,24,3.5,Great discounts during seasonal sales events,4856.81
+CUST-1079,2023-01-08,Male,30,Delhi,Gold,Desktop,63353.26,35.8,20,4.2,Fast delivery and smooth checkout experience,2963.7
+CUST-1080,2023-12-11,Male,24,Bengaluru,Silver,Mobile,64364.75,28.2,14,2.2,Great discounts during seasonal sales events,1418.33
+CUST-1081,2024-01-17,Male,55,Hyderabad,Silver,Desktop,47866.72,26.3,14,2.4,Fast delivery and smooth checkout experience,1213.15
+CUST-1082,2022-08-31,Female,23,Mumbai,Silver,Mobile,31929.26,26.3,8,3.3,Great discounts during seasonal sales events,815.83
+CUST-1083,2025-10-17,Male,33,Hyderabad,Bronze,Mobile,69545.52,31.1,16,4.5,Packaging was sturdy and arrived ahead of schedule,1219.94
+CUST-1084,2023-07-22,Female,48,Pune,Silver,Desktop,51045.11,39.2,18,3.7,Packaging was sturdy and arrived ahead of schedule,2497.04
+CUST-1085,2023-07-11,Female,24,Mumbai,Platinum,Desktop,70218.14,29.5,19,4.2,App interface is clean and easy to navigate,3621.74
+CUST-1086,2022-03-30,Female,47,Delhi,Silver,Mobile,38395.68,20.7,7,3.9,Average delivery speed but fair pricing overall,519.42
+CUST-1087,2025-07-02,Male,51,Mumbai,Bronze,Desktop,55998.54,34.6,18,4.9,Packaging was sturdy and arrived ahead of schedule,1662.0
+CUST-1088,2022-12-10,Female,48,Hyderabad,Silver,Tablet,75121.17,35.4,20,3.5,App interface is clean and easy to navigate,2617.86
+CUST-1089,2025-12-11,Female,32,Mumbai,Bronze,Mobile,79690.4,33.2,16,3.7,Great discounts during seasonal sales events,2247.38
+CUST-1090,2023-12-26,Female,19,Pune,Bronze,Mobile,80766.91,34.0,17,4.8,Good product selection with reliable shipping,2310.68
+CUST-1091,2025-07-01,Female,58,Mumbai,Platinum,Mobile,44269.73,25.8,12,3.2,Easy ordering process on mobile app,1504.03
+CUST-1092,2022-09-19,Male,33,Pune,Silver,Desktop,89948.4,20.6,15,3.8,Average delivery speed but fair pricing overall,2225.67
+CUST-1093,2022-08-31,Female,54,Hyderabad,Silver,Mobile,55195.55,21.1,12,2.7,App interface is clean and easy to navigate,1080.57
+CUST-1094,2025-03-15,Female,27,Delhi,Silver,Mobile,85290.02,14.9,19,3.1,Satisfied with quality and flexible return policy,3145.35
+CUST-1095,2025-04-11,Female,26,Hyderabad,Bronze,Mobile,71776.59,29.9,15,3.5,Satisfied with quality and flexible return policy,1231.77
+CUST-1096,2024-03-03,Male,53,Hyderabad,Bronze,Desktop,43095.86,27.3,14,3.0,Satisfied with quality and flexible return policy,1597.04
+CUST-1097,2022-02-16,Female,60,Pune,Gold,Mobile,65359.85,24.5,15,2.8,Fast delivery and smooth checkout experience,2231.29
+CUST-1098,2025-10-09,Female,56,Bengaluru,Silver,Desktop,79672.64,5.0,13,2.8,Love the loyalty perks and early access offers,1418.4
+CUST-1099,2023-07-29,Female,52,Delhi,Platinum,Mobile,84872.27,18.0,18,4.3,Easy ordering process on mobile app,3556.86
+CUST-1100,2025-09-28,Male,29,Mumbai,Silver,Tablet,69039.25,37.0,21,3.8,Easy ordering process on mobile app,2706.45
+CUST-1101,2025-06-25,Male,59,Delhi,Silver,Mobile,104167.36,22.7,18,3.3,Easy ordering process on mobile app,2736.55
+CUST-1102,2025-05-28,Male,48,Mumbai,Gold,Mobile,93157.73,30.9,18,4.0,Easy ordering process on mobile app,3434.88
+CUST-1103,2024-10-02,Female,26,Delhi,Platinum,Desktop,66610.26,16.9,12,3.1,Average delivery speed but fair pricing overall,1749.89
+CUST-1104,2024-09-09,Male,24,Delhi,Gold,Tablet,87752.56,39.5,22,4.4,Fast delivery and smooth checkout experience,3358.09
+CUST-1105,2024-02-17,Male,57,Bengaluru,Platinum,Mobile,112609.66,26.8,21,4.5,Great discounts during seasonal sales events,5234.97
+CUST-1106,2022-02-06,Male,31,Delhi,Gold,Mobile,113170.18,30.3,25,5.0,App interface is clean and easy to navigate,4542.37
+CUST-1107,2023-07-21,Female,52,Hyderabad,Gold,Desktop,46212.0,46.6,19,4.1,App interface is clean and easy to navigate,2423.65
+CUST-1108,2024-12-02,Female,25,Hyderabad,Bronze,Desktop,52542.8,40.1,22,3.8,Love the loyalty perks and early access offers,1863.58
+CUST-1109,2025-03-31,Female,31,Delhi,Gold,Mobile,103183.29,25.5,17,3.8,Love the loyalty perks and early access offers,3144.16
+CUST-1110,2024-03-27,Male,31,Delhi,Silver,Mobile,49776.1,23.3,14,3.8,Packaging was sturdy and arrived ahead of schedule,1997.44
+CUST-1111,2024-11-01,Female,31,Pune,Silver,Desktop,44226.64,25.4,10,3.1,Average delivery speed but fair pricing overall,1029.43
+CUST-1112,2022-02-01,Female,48,Mumbai,Gold,Desktop,61789.92,32.1,17,3.5,Good product selection with reliable shipping,2632.72
+CUST-1113,2023-11-15,Female,59,Mumbai,Platinum,Desktop,80824.76,27.2,21,4.4,App interface is clean and easy to navigate,3645.38
+CUST-1114,2024-01-12,Male,59,Mumbai,Platinum,Mobile,69849.67,24.8,12,3.5,Love the loyalty perks and early access offers,2121.41
+CUST-1115,2025-07-27,Female,51,Delhi,Bronze,Mobile,58338.16,39.7,17,3.8,Great discounts during seasonal sales events,1936.72
+CUST-1116,2023-03-31,Male,27,Bengaluru,Gold,Tablet,57841.54,27.1,21,3.5,Packaging was sturdy and arrived ahead of schedule,2573.11
+CUST-1117,2022-12-02,Male,61,Hyderabad,Gold,Desktop,57040.92,46.4,20,4.8,Great discounts during seasonal sales events,3420.43
+CUST-1118,2023-05-30,Male,42,Delhi,Silver,Desktop,53530.3,28.7,16,3.2,App interface is clean and easy to navigate,1570.58
+CUST-1119,2022-09-06,Female,43,Bengaluru,Bronze,Mobile,119914.29,42.3,27,3.1,Love the loyalty perks and early access offers,4359.08
+CUST-1120,2024-03-26,Male,49,Pune,Bronze,Mobile,78247.73,30.9,17,2.6,Average delivery speed but fair pricing overall,1834.26
+CUST-1121,2024-07-27,Male,52,Hyderabad,Gold,Desktop,90621.94,35.7,21,3.1,Satisfied with quality and flexible return policy,4154.6
+CUST-1122,2025-03-15,Male,60,Bengaluru,Silver,Mobile,61729.37,22.2,9,2.6,Customer support resolved my issue quickly,1063.81
+CUST-1123,2025-11-20,Female,44,Bengaluru,Platinum,Tablet,68094.91,21.2,19,3.8,Satisfied with quality and flexible return policy,3392.43
+CUST-1124,2022-04-18,Female,45,Bengaluru,Silver,Mobile,57015.37,31.7,16,3.0,Easy ordering process on mobile app,2026.54
+CUST-1125,2022-12-27,Female,51,Mumbai,Platinum,Desktop,22000.0,35.9,14,4.0,Satisfied with quality and flexible return policy,1438.46
+CUST-1126,2023-03-16,Female,30,Mumbai,Silver,Desktop,43061.81,28.3,14,3.1,Great discounts during seasonal sales events,1604.25
+CUST-1127,2022-12-31,Female,32,Pune,Gold,Mobile,33977.01,17.7,9,2.9,App interface is clean and easy to navigate,960.26
+CUST-1128,2025-04-22,Female,46,Bengaluru,Bronze,Mobile,24754.54,17.1,7,3.8,Packaging was sturdy and arrived ahead of schedule,419.37
+CUST-1129,2022-07-23,Female,21,Bengaluru,Silver,Desktop,46897.46,16.6,13,3.4,Customer support resolved my issue quickly,1189.54
+CUST-1130,2022-02-13,Male,33,Hyderabad,Gold,Desktop,99824.07,13.9,14,3.0,Satisfied with quality and flexible return policy,2739.15
+CUST-1131,2025-06-10,Female,50,Delhi,Platinum,Mobile,71066.84,28.9,22,3.9,Fast delivery and smooth checkout experience,4121.54
+CUST-1132,2025-11-04,Male,61,Pune,Gold,Desktop,99101.84,37.0,20,3.6,Good product selection with reliable shipping,3944.3
+CUST-1133,2022-11-27,Male,41,Hyderabad,Bronze,Tablet,80630.63,27.9,15,3.7,Average delivery speed but fair pricing overall,1841.76
+CUST-1134,2023-05-01,Female,36,Bengaluru,Silver,Mobile,88433.74,9.9,20,3.1,Customer support resolved my issue quickly,3476.16
+CUST-1135,2024-01-05,Male,38,Bengaluru,Bronze,Mobile,53081.16,26.5,16,3.0,Great discounts during seasonal sales events,1052.42
+CUST-1136,2024-02-07,Female,49,Pune,Bronze,Mobile,83002.97,26.7,17,3.5,Packaging was sturdy and arrived ahead of schedule,2325.55
+CUST-1137,2025-12-17,Male,42,Hyderabad,Gold,Mobile,87303.0,44.8,22,3.1,Great discounts during seasonal sales events,3557.88
+CUST-1138,2023-08-14,Female,20,Pune,Gold,Mobile,59890.41,16.3,12,3.2,Average delivery speed but fair pricing overall,1713.68
+CUST-1139,2022-01-18,Male,42,Mumbai,Gold,Mobile,83750.35,24.9,19,3.8,App interface is clean and easy to navigate,3991.76
+CUST-1140,2023-09-10,Female,36,Hyderabad,Gold,Desktop,83889.94,41.6,23,3.9,Average delivery speed but fair pricing overall,4549.25
+CUST-1141,2024-03-23,Female,49,Delhi,Gold,Mobile,60459.39,31.6,18,4.7,App interface is clean and easy to navigate,2764.56
+CUST-1142,2024-01-25,Female,57,Mumbai,Gold,Tablet,48421.86,32.5,16,3.2,Customer support resolved my issue quickly,1909.27
+CUST-1143,2024-01-18,Male,61,Delhi,Bronze,Mobile,47133.31,28.9,13,3.7,Packaging was sturdy and arrived ahead of schedule,1097.34
+CUST-1144,2025-09-09,Male,45,Delhi,Bronze,Mobile,73816.62,30.6,13,3.6,Love the loyalty perks and early access offers,1539.79
+CUST-1145,2025-03-24,Female,34,Mumbai,Silver,Desktop,78867.21,34.2,18,3.7,App interface is clean and easy to navigate,2411.31
+CUST-1146,2023-01-03,Female,38,Bengaluru,Gold,Desktop,55356.96,21.5,17,3.2,Packaging was sturdy and arrived ahead of schedule,2127.3
+CUST-1147,2023-06-03,Female,26,Hyderabad,Bronze,Mobile,72558.29,35.0,14,3.9,Fast delivery and smooth checkout experience,1684.65
+CUST-1148,2024-09-01,Male,60,Bengaluru,Silver,Mobile,83981.28,17.0,16,3.5,Fast delivery and smooth checkout experience,2099.23
+CUST-1149,2023-08-23,Female,56,Bengaluru,Gold,Mobile,84982.01,30.6,18,4.4,Average delivery speed but fair pricing overall,2942.85
+CUST-1150,2023-09-18,Female,56,Bengaluru,Bronze,Mobile,104589.48,29.4,20,3.6,Average delivery speed but fair pricing overall,2367.7
+CUST-1151,2022-09-03,Male,33,Bengaluru,Silver,Mobile,98816.6,23.1,18,3.8,Customer support resolved my issue quickly,3200.0
+CUST-1152,2023-01-07,Male,33,Pune,Platinum,Mobile,50972.88,27.8,21,3.7,Satisfied with quality and flexible return policy,3481.11
+CUST-1153,2024-12-17,Female,56,Hyderabad,Gold,Mobile,107355.31,23.0,22,3.7,Customer support resolved my issue quickly,4518.34
+CUST-1154,2025-05-15,Male,42,Mumbai,Bronze,Mobile,60849.49,19.4,10,2.8,App interface is clean and easy to navigate,1203.96
+CUST-1155,2025-02-19,Female,50,Pune,Gold,Tablet,93942.33,25.2,22,4.0,Great discounts during seasonal sales events,4217.02
+CUST-1156,2023-03-26,Male,40,Pune,Silver,Desktop,73427.72,19.2,13,4.4,Customer support resolved my issue quickly,1805.13
+CUST-1157,2022-07-19,Female,38,Bengaluru,Gold,Mobile,63344.86,30.6,16,3.6,Love the loyalty perks and early access offers,2424.11
+CUST-1158,2022-08-22,Male,46,Hyderabad,Bronze,Mobile,34038.37,18.8,10,1.9,Great discounts during seasonal sales events,658.52
+CUST-1159,2023-07-29,Male,54,Mumbai,Silver,Mobile,68397.15,33.7,17,3.4,Customer support resolved my issue quickly,2192.95
+CUST-1160,2024-01-26,Male,33,Pune,Silver,Mobile,39252.95,18.5,13,3.8,Packaging was sturdy and arrived ahead of schedule,1819.35
+CUST-1161,2025-07-27,Female,54,Delhi,Bronze,Desktop,92313.28,23.5,16,3.6,Average delivery speed but fair pricing overall,1872.37
+CUST-1162,2025-08-05,Male,29,Delhi,Platinum,Desktop,103852.65,23.0,20,4.1,App interface is clean and easy to navigate,4516.73
+CUST-1163,2022-01-04,Female,36,Mumbai,Bronze,Tablet,55264.87,38.6,14,4.5,Easy ordering process on mobile app,1588.35
+CUST-1164,2024-10-30,Female,59,Pune,Bronze,Tablet,78341.39,30.6,16,3.9,Great discounts during seasonal sales events,1848.16
+CUST-1165,2023-03-13,Male,60,Mumbai,Silver,Tablet,56766.78,26.3,18,4.1,Satisfied with quality and flexible return policy,1771.67
+CUST-1166,2022-10-16,Female,59,Bengaluru,Gold,Tablet,58801.82,32.0,19,4.2,Easy ordering process on mobile app,3105.85
+CUST-1167,2024-03-21,Male,32,Mumbai,Gold,Mobile,88264.39,11.1,20,3.7,Great discounts during seasonal sales events,3385.12
+CUST-1168,2022-02-19,Male,56,Hyderabad,Platinum,Mobile,71190.7,27.7,25,4.3,Good product selection with reliable shipping,4275.05
+CUST-1169,2023-05-03,Female,60,Mumbai,Bronze,Mobile,108532.61,44.0,21,4.7,Average delivery speed but fair pricing overall,3780.82
+CUST-1170,2024-03-17,Male,62,Pune,Silver,Mobile,61873.12,29.1,16,3.4,Fast delivery and smooth checkout experience,2262.5
+CUST-1171,2023-02-02,Female,19,Delhi,Bronze,Mobile,92986.06,28.5,16,3.2,Great discounts during seasonal sales events,1612.24
+CUST-1172,2024-05-16,Male,51,Mumbai,Silver,Desktop,74045.68,32.4,16,4.6,Easy ordering process on mobile app,2774.99
+CUST-1173,2023-11-03,Female,62,Mumbai,Platinum,Desktop,88711.34,35.2,22,4.5,Great discounts during seasonal sales events,5228.45
+CUST-1174,2025-03-13,Male,52,Mumbai,Gold,Mobile,62609.69,12.0,10,3.3,Satisfied with quality and flexible return policy,1348.8
+CUST-1175,2022-09-23,Female,29,Delhi,Silver,Mobile,70959.26,14.5,11,3.0,Packaging was sturdy and arrived ahead of schedule,1758.19
+CUST-1176,2022-03-25,Female,52,Hyderabad,Silver,Mobile,69574.52,29.7,17,3.3,App interface is clean and easy to navigate,2431.61
+CUST-1177,2024-02-13,Female,23,Mumbai,Platinum,Mobile,54442.8,22.3,13,3.9,Customer support resolved my issue quickly,2091.81
+CUST-1178,2023-01-11,Male,40,Hyderabad,Silver,Desktop,85903.71,38.5,23,4.7,Packaging was sturdy and arrived ahead of schedule,3445.42
+CUST-1179,2024-10-28,Male,46,Mumbai,Bronze,Desktop,85655.23,25.5,15,3.7,Good product selection with reliable shipping,1905.22
+CUST-1180,2022-05-17,Male,39,Hyderabad,Silver,Desktop,84464.65,12.5,22,2.0,Great discounts during seasonal sales events,3303.91
+CUST-1181,2024-04-19,Male,49,Pune,Bronze,Mobile,104276.28,17.9,17,3.0,Great discounts during seasonal sales events,2360.78
+CUST-1182,2025-12-16,Male,29,Hyderabad,Bronze,Mobile,102436.24,6.0,16,3.6,Love the loyalty perks and early access offers,1768.49
+CUST-1183,2022-05-16,Male,45,Hyderabad,Bronze,Mobile,64126.16,26.1,11,3.3,Good product selection with reliable shipping,1209.05
+CUST-1184,2023-03-17,Female,47,Hyderabad,Silver,Desktop,79834.1,26.5,22,2.5,Love the loyalty perks and early access offers,3261.88
+CUST-1185,2025-05-17,Male,46,Mumbai,Silver,Desktop,58904.39,24.6,18,4.4,Great discounts during seasonal sales events,1763.87
+CUST-1186,2024-02-19,Male,31,Mumbai,Silver,Mobile,72490.46,36.6,20,4.2,Satisfied with quality and flexible return policy,2195.37
+CUST-1187,2022-09-13,Female,32,Mumbai,Silver,Tablet,59405.26,37.6,14,3.9,Packaging was sturdy and arrived ahead of schedule,1900.11
+CUST-1188,2022-11-08,Female,30,Delhi,Platinum,Mobile,106021.48,26.6,24,3.9,App interface is clean and easy to navigate,4867.33
+CUST-1189,2025-01-21,Male,39,Hyderabad,Gold,Desktop,79637.66,10.9,12,3.4,Easy ordering process on mobile app,1910.13
+CUST-1190,2025-06-10,Female,44,Delhi,Silver,Mobile,67421.39,32.9,21,3.4,App interface is clean and easy to navigate,2578.82
+CUST-1191,2023-06-11,Male,34,Hyderabad,Bronze,Mobile,97065.99,32.4,22,4.3,Fast delivery and smooth checkout experience,3637.23
+CUST-1192,2023-11-23,Female,37,Mumbai,Platinum,Desktop,26417.08,30.5,15,4.5,Average delivery speed but fair pricing overall,1692.05
+CUST-1193,2025-02-16,Female,31,Hyderabad,Bronze,Mobile,29703.85,35.9,6,4.0,Satisfied with quality and flexible return policy,601.68
+CUST-1194,2022-09-16,Male,28,Mumbai,Silver,Mobile,88712.61,18.7,15,3.2,Love the loyalty perks and early access offers,2189.07
+CUST-1195,2022-10-29,Female,47,Bengaluru,Platinum,Mobile,73269.84,44.1,27,4.7,Great discounts during seasonal sales events,5730.72
+CUST-1196,2025-02-04,Female,54,Hyderabad,Silver,Mobile,77259.37,20.3,19,3.8,Fast delivery and smooth checkout experience,2930.68
+CUST-1197,2022-09-30,Male,31,Pune,Gold,Desktop,44145.68,34.0,19,3.3,Fast delivery and smooth checkout experience,2332.87
+CUST-1198,2025-01-30,Male,56,Delhi,Silver,Desktop,71512.09,14.5,10,2.1,Great discounts during seasonal sales events,1608.45
+CUST-1199,2023-12-27,Female,44,Mumbai,Gold,Desktop,114073.7,20.6,22,3.6,App interface is clean and easy to navigate,4331.54
+CUST-1200,2025-12-16,Female,26,Delhi,Bronze,Mobile,89308.19,40.1,23,4.4,Easy ordering process on mobile app,3141.51
+CUST-1201,2022-02-18,Male,35,Mumbai,Bronze,Mobile,75563.84,25.9,12,3.7,Good product selection with reliable shipping,1602.64
+CUST-1202,2025-10-13,Male,19,Pune,Silver,Mobile,62779.87,34.7,18,4.0,Love the loyalty perks and early access offers,2675.25
+CUST-1203,2022-11-25,Female,20,Hyderabad,Bronze,Mobile,63713.97,29.9,16,3.4,App interface is clean and easy to navigate,2317.6
+CUST-1204,2022-02-21,Female,33,Mumbai,Gold,Mobile,27286.84,27.2,12,3.9,Good product selection with reliable shipping,1020.2
+CUST-1205,2024-11-23,Female,38,Mumbai,Bronze,Tablet,77410.45,38.9,14,3.9,App interface is clean and easy to navigate,1453.1
+CUST-1206,2024-02-17,Female,54,Mumbai,Silver,Desktop,89755.15,26.1,18,3.2,Good product selection with reliable shipping,2581.6
+CUST-1207,2025-05-07,Female,24,Pune,Gold,Desktop,38911.99,13.8,10,2.8,Great discounts during seasonal sales events,1331.85
+CUST-1208,2022-06-08,Male,55,Bengaluru,Gold,Mobile,58110.25,21.6,14,4.4,Customer support resolved my issue quickly,2009.92
+CUST-1209,2022-04-28,Female,29,Hyderabad,Silver,Mobile,47693.24,32.4,14,2.7,Packaging was sturdy and arrived ahead of schedule,1590.62
+CUST-1210,2024-04-08,Female,25,Delhi,Silver,Mobile,51727.62,31.2,14,3.9,Packaging was sturdy and arrived ahead of schedule,1347.75
+CUST-1211,2025-07-11,Male,49,Delhi,Platinum,Mobile,73123.11,15.5,16,2.7,Fast delivery and smooth checkout experience,3103.23
+CUST-1212,2023-08-16,Male,53,Mumbai,Gold,Mobile,28227.55,22.2,12,3.2,Good product selection with reliable shipping,860.28
+CUST-1213,2025-03-10,Female,45,Pune,Gold,Mobile,84899.68,23.3,18,3.1,Good product selection with reliable shipping,3361.7
+CUST-1214,2025-08-16,Male,24,Bengaluru,Platinum,Mobile,87830.96,25.1,20,2.9,Good product selection with reliable shipping,5292.52
+CUST-1215,2025-06-23,Male,24,Delhi,Gold,Tablet,66726.85,17.0,15,3.3,Fast delivery and smooth checkout experience,2306.96
+CUST-1216,2024-01-13,Male,36,Hyderabad,Bronze,Mobile,22000.0,23.0,4,3.1,Customer support resolved my issue quickly,264.49
+CUST-1217,2024-10-16,Female,38,Delhi,Silver,Tablet,51075.21,22.2,14,2.1,Packaging was sturdy and arrived ahead of schedule,1544.4
+CUST-1218,2024-02-07,Female,62,Pune,Bronze,Mobile,97890.94,34.2,20,4.2,Customer support resolved my issue quickly,2152.6
+CUST-1219,2024-09-11,Male,31,Mumbai,Gold,Mobile,22000.0,34.5,14,4.6,Customer support resolved my issue quickly,1319.68
+CUST-1220,2024-04-07,Female,27,Delhi,Platinum,Mobile,64702.01,26.8,21,4.9,Great discounts during seasonal sales events,3366.03
+CUST-1221,2024-02-06,Female,60,Bengaluru,Silver,Mobile,47219.98,24.9,9,3.6,Packaging was sturdy and arrived ahead of schedule,789.74
+CUST-1222,2023-09-30,Female,25,Bengaluru,Silver,Mobile,88895.98,29.1,14,3.6,Customer support resolved my issue quickly,2680.81
+CUST-1223,2024-08-11,Male,20,Mumbai,Bronze,Mobile,57822.61,21.5,14,4.0,App interface is clean and easy to navigate,1490.53
+CUST-1224,2025-01-01,Male,37,Mumbai,Platinum,Tablet,80483.03,18.8,18,4.7,Great discounts during seasonal sales events,3669.42
+CUST-1225,2025-09-03,Female,36,Bengaluru,Bronze,Mobile,83874.67,20.5,16,3.8,Fast delivery and smooth checkout experience,1852.81
+CUST-1226,2024-06-14,Male,46,Bengaluru,Bronze,Desktop,110560.74,22.9,18,2.8,Great discounts during seasonal sales events,2589.86
+CUST-1227,2022-05-27,Female,57,Bengaluru,Bronze,Mobile,67738.22,18.7,15,3.3,Easy ordering process on mobile app,1794.4
+CUST-1228,2024-05-07,Male,60,Delhi,Bronze,Mobile,79896.93,29.3,19,3.8,Customer support resolved my issue quickly,2305.44
+CUST-1229,2023-04-07,Male,31,Delhi,Silver,Mobile,40813.83,33.8,16,2.8,Good product selection with reliable shipping,1998.22
+CUST-1230,2022-02-09,Female,62,Bengaluru,Silver,Mobile,96998.68,15.3,17,3.3,Average delivery speed but fair pricing overall,2630.68
+CUST-1231,2022-04-16,Female,46,Bengaluru,Silver,Tablet,56029.31,28.2,10,4.8,Good product selection with reliable shipping,1170.67
+CUST-1232,2024-05-13,Female,22,Mumbai,Bronze,Desktop,60224.16,26.2,16,3.8,Good product selection with reliable shipping,1278.83
+CUST-1233,2025-10-11,Male,60,Delhi,Bronze,Desktop,71532.8,30.7,19,4.4,Good product selection with reliable shipping,1550.42
+CUST-1234,2024-01-09,Male,25,Bengaluru,Silver,Mobile,39179.43,27.9,15,3.6,Love the loyalty perks and early access offers,1445.8
+CUST-1235,2023-10-13,Male,44,Mumbai,Bronze,Mobile,76804.17,16.4,12,3.0,Easy ordering process on mobile app,1196.68
+CUST-1236,2022-05-10,Male,53,Bengaluru,Gold,Tablet,92316.79,17.9,20,3.3,Packaging was sturdy and arrived ahead of schedule,3183.6
+CUST-1237,2024-09-13,Female,29,Bengaluru,Bronze,Mobile,78151.61,28.2,19,3.1,Satisfied with quality and flexible return policy,2104.65
+CUST-1238,2022-03-22,Male,30,Mumbai,Silver,Mobile,38633.15,36.2,19,3.3,Satisfied with quality and flexible return policy,2122.15
+CUST-1239,2025-05-13,Female,39,Delhi,Silver,Mobile,69400.0,10.3,11,3.5,Satisfied with quality and flexible return policy,946.6
+CUST-1240,2025-04-06,Female,57,Delhi,Silver,Desktop,87582.61,30.8,19,4.4,Packaging was sturdy and arrived ahead of schedule,2766.72
+CUST-1241,2025-12-17,Male,28,Hyderabad,Bronze,Desktop,32562.24,37.5,15,3.4,Easy ordering process on mobile app,1269.62
+CUST-1242,2023-02-20,Male,48,Delhi,Bronze,Desktop,49429.91,26.8,13,4.0,Average delivery speed but fair pricing overall,1177.47
+CUST-1243,2022-08-25,Female,38,Delhi,Gold,Desktop,90407.42,32.4,19,3.6,Fast delivery and smooth checkout experience,3225.7
+CUST-1244,2023-03-14,Male,23,Bengaluru,Bronze,Mobile,77672.0,22.4,17,3.5,Customer support resolved my issue quickly,1997.18
+CUST-1245,2025-03-13,Male,50,Hyderabad,Silver,Tablet,80651.4,27.0,19,3.7,Easy ordering process on mobile app,3138.38
+CUST-1246,2022-11-16,Male,55,Delhi,Silver,Mobile,111049.39,15.0,19,3.5,Great discounts during seasonal sales events,3600.64
+CUST-1247,2025-07-19,Male,44,Bengaluru,Silver,Desktop,81839.61,9.2,14,2.8,App interface is clean and easy to navigate,2067.81
+CUST-1248,2022-08-14,Female,26,Delhi,Silver,Mobile,85815.65,35.5,20,4.6,Love the loyalty perks and early access offers,3083.47
+CUST-1249,2022-03-13,Female,25,Bengaluru,Gold,Tablet,128925.66,20.1,27,3.4,Satisfied with quality and flexible return policy,6011.88
+CUST-1250,2022-11-17,Female,37,Delhi,Gold,Mobile,67510.1,24.4,14,3.7,Packaging was sturdy and arrived ahead of schedule,2305.62

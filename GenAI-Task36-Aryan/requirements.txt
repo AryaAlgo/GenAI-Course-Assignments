@@ -1,0 +1,8 @@
+langchain-core>=0.3.0
+langchain-huggingface>=0.1.0
+huggingface-hub>=0.25.0
+python-dotenv>=1.0.0
+jupyter>=1.0.0
+# Optional (only needed if running google/flan-t5-base locally via HuggingFacePipeline):
+# transformers>=4.44.0
+# torch>=2.2.0
